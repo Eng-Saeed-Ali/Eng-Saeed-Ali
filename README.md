@@ -3,6 +3,9 @@
 </p>
 
 <p align="center">
+  <a href="https://eng-saeed-ali.github.io/Qawam-Studio/">
+    <img src="https://img.shields.io/badge/Live%20Interactive%20CPQ%20Demo-Qawam--Studio-10B981?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Interactive CPQ Demo — Qawam-Studio"/>
+  </a>
   <a href="https://www.linkedin.com/in/eng-saeed-ali">
     <img src="https://img.shields.io/badge/LinkedIn-Eng--Saeed--Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -112,7 +115,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Python%203.14%20(100%25%20Stdlib%20%C2%B7%200%20Deps)-F59E0B?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.14 100% Stdlib Zero Dependencies"/>
-  <img src="https://img.shields.io/badge/Code%20LOC-2%2C525%20LOC%20(Src%2BTests)-D97706?style=for-the-badge" alt="2,525 Code LOC"/>
+  <img src="https://img.shields.io/badge/Code%20LOC-2%2C248%20LOC%20(Src%2BTests)-D97706?style=for-the-badge" alt="2,248 Code LOC"/>
   <img src="https://img.shields.io/badge/Tests%20Passing-44%20%2F%2044%20%2B%20FF--1..FF--4b-10B981?style=for-the-badge" alt="44 Tests Passing"/>
   <img src="https://img.shields.io/badge/Oracle%20Parity-1%2C050%20%2F%201%2C050%20DFS-34D399?style=for-the-badge" alt="1,050/1,050 DFS Oracle Parity"/>
   <a href="https://github.com/Eng-Saeed-Ali/OptiFreight-Core/releases/tag/v1.0.0">
@@ -150,6 +153,45 @@
 
 ---
 
+### 🎨 4. [Qawam-Studio (قَوَام استوديو)](https://github.com/Eng-Saeed-Ali/Qawam-Studio) — Multi-Vertical RTL/LTR Commerce & Zero-Float 2D-Nesting CPQ Suite
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Stack-HTML5%20%C2%B7%20CSS3%20%C2%B7%20Vanilla%20JS%20(0%20Deps)-06B6D4?style=for-the-badge&logo=javascript&logoColor=white" alt="HTML5 CSS3 Vanilla JS Zero Dependencies"/>
+  <img src="https://img.shields.io/badge/Code%20LOC-5%2C285%20LOC%20(App%2BVerifier)-0284C7?style=for-the-badge" alt="5,285 Code LOC"/>
+  <img src="https://img.shields.io/badge/QA-0%20Impeccable%20%C2%B7%20100%25%20Playwright%20PASS-10B981?style=for-the-badge" alt="0 Impeccable Findings and 100% Playwright E2E PASS"/>
+  <a href="https://eng-saeed-ali.github.io/Qawam-Studio/">
+    <img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-059669?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo on GitHub Pages"/>
+  </a>
+  <a href="https://github.com/Eng-Saeed-Ali/Qawam-Studio/releases/tag/v1.1.0">
+    <img src="https://img.shields.io/badge/Release-v1.1.0-F59E0B?style=for-the-badge" alt="Release v1.1.0"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://eng-saeed-ali.github.io/Qawam-Studio/">
+    <img src="assets/qawam_studio_showcase.png" width="100%" alt="Qawam-Studio Multi-Vertical RTL/LTR Commerce and 2D-Nesting CPQ Showcase"/>
+  </a>
+</p>
+
+- **Real-World Commercial Problem Solved:** Unifies three distinct bilingual (`RTL/LTR`) commercial verticals in one zero-bundler web platform—**`RAWNAQ`** (luxury laser-engraving atelier), **`MIQYAS`** (illuminated signage & millimeter-exact `0 deg / 90 deg` 2D sheet/roll cutting-waste CPQ lab), and **`MADAR`** (B2B hardware spec comparator & wholesale tier tender builder)—eliminating SaaS overhead, floating-point pricing drift, and manual quoting delays.
+- **CPQ & Frontend Mechanics:** Engineered in **`5,285` code LOC** across zero-dependency `HTML5`, `CSS3`, Vanilla `ES6+` JavaScript, and a Python Playwright verifier (`verify_qawam.py`), featuring live Desktop/Mobile App viewport switching, interactive SVG LED glow and compound `<path>` 2D sheet/roll nesting layouts, and consolidated integer `SAR` + `15% VAT` `@media print` A4/PDF proforma tax invoices.
+- **Design System & Accessibility Craft:** Built on calibrated `2+1` WCAG AA color tokens (primary CTA contrast **`5.94:1`–`7.08:1`**), clean native Arabic RTL typography (`letter-spacing: 0`), responsive Desktop (`1440x900`) and Mobile (`390x844`) viewports, and `14` studio product visuals with zero horizontal overflow.
+- **Verification Proof:** Cleared **`0` `impeccable detect` findings** across all `6` Desktop and Mobile passes and achieved **`100%` headless Chrome Playwright E2E `PASS`** (`0` console, page, or network errors), deployed live via GitHub Pages (`HTTP 200`).
+
+<p align="center">
+  <a href="https://eng-saeed-ali.github.io/Qawam-Studio/">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Launch%20Live%20CPQ-Qawam--Studio-10B981?style=for-the-badge&logo=githubpages&logoColor=white" alt="Launch Live Qawam-Studio CPQ Demo"/>
+  </a>
+  <a href="https://github.com/Eng-Saeed-Ali/Qawam-Studio">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Explore%20Repository-Qawam--Studio-0F172A?style=for-the-badge&logo=github" alt="Explore Qawam-Studio Repository"/>
+  </a>
+  <a href="https://github.com/Eng-Saeed-Ali/Qawam-Studio/releases/tag/v1.1.0">
+    <img src="https://img.shields.io/badge/%F0%9F%8F%B7%EF%B8%8F%20Release%20v1.1.0-Verified-F59E0B?style=for-the-badge" alt="Qawam-Studio Release v1.1.0"/>
+  </a>
+</p>
+
+---
+
 ## 🛡️ Engineering Doctrine & Production Track Record
 
 <p align="center">
@@ -161,6 +203,7 @@
 | **[VectraGate-Core (بَرْزَخ)](https://github.com/Eng-Saeed-Ali/VectraGate-Core)** | **OT/ICS Binary Firewall & DAG Interlock**<br>`C++17/20` · `Python 3.14` · `DuckDB 2.0` · `OpenPyXL` | `alignas(64)` zero-heap arena, 256-slot wait-free `SpscRingBuffer`, Modbus/MQTT CVE decoders, Kahn DAG rollback, Nygard breaker & `BLAKE2b-64` chain | `104 / 104` tests · `FF-1..FF-9`<br>`1,050 / 1,050` 3-Way Parity (`v1.0.0`) |
 | **[Qistas-Core (قِسْطَاس)](https://github.com/Eng-Saeed-Ali/Qistas-Core)** | **Bilingual FinTech Reconciliation & Ledger**<br>`Python 3.14` · `DuckDB 2.0` · `OpenPyXL` | 5-stage Arabic/English `NFKC` normalizer, iterative B&B `Subset-Sum`, 5-account double-entry conservation, `CWE-1236` `.xlsx` & `BLAKE2b-64` chain | `110 / 110` tests · `FF-1..FF-8`<br>`1,050 / 1,050` Oracle Parity (`v1.0.0`) |
 | **[OptiFreight-Core](https://github.com/Eng-Saeed-Ali/OptiFreight-Core)** | **3D LTL Freight & Axle-Physics Optimizer**<br>`Python 3.14` (`100% Stdlib` · `0` External Deps) | Dual `Dijkstra`, Event-Space B&B, `O(1)` persistent `RouteStep.prev` DAG, `11.5t` lever-arm drive-axle physics, `LIFO` & `EU 561/2006` tachograph FSM | `44 / 44` tests · `FF-1..FF-4b`<br>`1,050 / 1,050` DFS Parity (`v1.0.0`) |
+| **[Qawam-Studio (قَوَام)](https://github.com/Eng-Saeed-Ali/Qawam-Studio)** | **Multi-Vertical RTL/LTR Commerce & 2D-Nesting CPQ**<br>`HTML5` · `CSS3` · `Vanilla JS` (`0` Deps) · `Playwright` | 3 distinct bilingual storefronts (`RAWNAQ` / `MIQYAS` / `MADAR`), `0 deg / 90 deg` 2D sheet/roll nesting CPQ, integer `SAR` + `15% VAT` `@media print` invoices & WCAG AA (`5.94:1–7.08:1`) | `5,285` code LOC · `0` `impeccable`<br>Playwright E2E `PASS` · [Live Demo](https://eng-saeed-ali.github.io/Qawam-Studio/) (`v1.1.0`) |
 | **[Enterprise-Trade-Copier-Fleet](https://github.com/Eng-Saeed-Ali/Enterprise-Trade-Copier-Fleet)** | **Kernel IPC & Multi-Terminal Fleet**<br>`MQL5/MQL4` · `C++` · `Win32 Registry` · `PowerShell` | Bypassed Windows Server `win32k.sys` `65,536` GDI handle ceiling via Desktop Heap tuning & `< 0.1ms` Shared-Memory `FILE_COMMON` IPC (`< 10%` CPU across `53` active terminals) | Production Fleet Deployed<br>`5.0 ★` Verified Client Delivery |
 | **[Amz-Hunt](https://github.com/Eng-Saeed-Ali/Amz-Hunt)** | **Anti-Bot Telemetry & Observability**<br>`Python AsyncIO` · `curl_cffi` · `aiosqlite` · `Prometheus` · `Grafana` | Hexagonal `AsyncIO` pipeline with Chrome 124 `TLS 1.3 JA3/JA4` impersonation, zero-budget real-time deal detection, Docker stack, `Prometheus` & 10-panel `Grafana` | `7 / 7` Phases Complete<br>Real-Time Alerting & Metrics |
 | **[Enterprise-IoT-Edge-Mesh-System](https://github.com/Eng-Saeed-Ali/Enterprise-IoT-Edge-Mesh-System)** | **Decentralized Industrial Edge Mesh**<br>`ESP32 FreeRTOS` · `C++ painlessMesh` · `Python` · `Firebase` | Non-blocking hardware-ISR `painlessMesh` sensor/actuator nodes (OLED, RFID access lockdown, DHT22/MQ-135 gas alerts) + Python serial SSL/TLS cloud offload gateway | Zero-Blocking Firmware<br>Multi-Node Mesh & Cloud Bridge |
